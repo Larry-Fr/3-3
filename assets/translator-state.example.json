@@ -1,0 +1,9 @@
+{
+  "schema": "paper2cn-state-v1.2",
+  "status": "in_progress",
+  "completed_batch_ids": [],
+  "pending_batch_ids": ["B0001"],
+  "last_record": null,
+  "resume_rule": "Use record after each batch; it refreshes the formal result as partial. Re-running prepare invalidates old translations, audit and review; finalize always re-audits current inputs.",
+  "change_log": []
+}

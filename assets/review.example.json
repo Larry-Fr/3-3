@@ -1,0 +1,14 @@
+{
+  "schema": "paper2cn-review-v1.2",
+  "scope": "ILLUSTRATIVE TEMPLATE ONLY; replace every value from the current source",
+  "extraction_sha256": "REPLACE_WITH_CURRENT_source.json_extraction_sha256",
+  "sentence_reviews": [
+    {
+      "sentence_id": "S000001",
+      "back_checked": false,
+      "semantic_roles_checked": false,
+      "issues": ["Template only: perform the actual back comparison before setting both checks to true."]
+    }
+  ],
+  "resolutions": []
+}

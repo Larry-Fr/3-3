@@ -1,0 +1,5 @@
+source,target,aliases,forbidden_target
+large language model,大语言模型,large language models,
+retrieval-augmented generation,检索增强生成,,
+specific surface area,比表面积,specific surface areas,
+activation energy,活化能,,

@@ -1,0 +1,25 @@
+{
+  "schema": "paper2cn-terminology-v1.2",
+  "status": "draft",
+  "revision": 1,
+  "scope": "ILLUSTRATIVE TEMPLATE ONLY; lock only after reviewing the actual source",
+  "terms": [
+    {
+      "source": "credible interval",
+      "target": "可信区间",
+      "aliases": ["credible intervals"],
+      "forbidden_target": ["置信区间"],
+      "source_evidence": ["S000001"],
+      "note": "Distinguish from confidence interval; replace this synthetic example as needed."
+    },
+    {
+      "source": "confidence interval",
+      "target": "置信区间",
+      "aliases": ["confidence intervals"],
+      "forbidden_target": ["可信区间"],
+      "source_evidence": ["S000001"],
+      "note": "Both terms may legitimately occur in one sentence; check the source role of each."
+    }
+  ],
+  "change_log": []
+}

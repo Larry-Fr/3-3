@@ -1,0 +1,5 @@
+Illustrative synthetic input — not an official test case
+
+The specific surface area was 120 m² at 300 °C [2]. The activation energy E_a^1 remained unchanged, whereas the control did not converge.
+
+Figure 1. Normalized response versus time; error bars denote one standard deviation.

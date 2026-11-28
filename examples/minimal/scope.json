@@ -1,0 +1,6 @@
+{
+  "selectors": [],
+  "expected_sentence_ids": ["S000001", "S000002"],
+  "coverage_basis": "external_expected_sentence_ids",
+  "source": "synthetic_minimal_example_not_an_official_contract"
+}
